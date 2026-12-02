@@ -9,7 +9,6 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        unsafeWindow
-// @connect      keyvault-vn.onrender.com
 // @run-at       document-start
 // ==/UserScript==
 
